@@ -1,0 +1,4 @@
+Dev\Mats\eldoriaChat\commands\ChatOffCommand.class
+Dev\Mats\eldoriaChat\listeners\ChatListener.class
+Dev\Mats\eldoriaChat\commands\ChatOnCommand.class
+Dev\Mats\eldoriaChat\EldoriaChat.class

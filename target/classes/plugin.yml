@@ -1,0 +1,12 @@
+name: EldoriaChat
+version: '1.0.0'
+main: Dev.Mats.eldoriaChat.EldoriaChat
+api-version: '1.21'
+authors: [ Matsoe1000 ]
+commands:
+  chatoff:
+    description: Zet de chat uit!
+    usage: <command>
+  chaton:
+    description: Zet de chat aan!
+    usage: <command>
